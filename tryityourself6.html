@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>try it yourself JS</title>
+    <link rel="stylesheet" href="./Program_JQ/styleCSS/tryityourself.css">
+    <script src="./JS/tryityourself6.js"></script>
+</head>
+<body>
+
+    <h1 id="heading" onclick="changeHeading()">Online Book Store</h1>
+
+    <hr>
+
+    <h3>Available Books</h3>
+
+    <p class="book">Book 1</p>
+    <p class="book">Book 2</p>
+    <p class="book">Book 3</p>
+
+    <button onclick="showBooks()">Available Books</button>
+    <button onclick="favouriteBooks()">My Favourite Books</button>
+
+    <h3>My Favourite Book List</h3>
+    <p id="bookList"></p>
+    <p id="total"></p>
+
+    <hr>
+
+    <h3>Search Book</h3>
+
+    <input type="text" id="search" placeholder="Enter book name"
+           oninput="searchBook()">
+
+    <p id="searchResult"></p>
+    <p id="characters"></p>
+
+    <hr>
+
+    <h3>Select Category</h3>
+
+    <select id="category" onchange="showCategory()">
+        <option value="">Select Category</option>
+        <option value="Programming">Programming</option>
+        <option value="Database">Database</option>
+        <option value="Networking">Networking</option>
+    </select>
+
+    <p id="categoryResult"></p>
+
+    <hr>
+
+    <h3>Book Card</h3>
+
+    <div id="card" onmouseover="changeColor()"
+         onmouseout="restoreColor()">
+        <h3>Java Programming</h3>
+        <p>Learn Java Programming</p>
+    </div>
+
+    <hr>
+
+    <h3>Enquiry Form</h3>
+
+    <form onsubmit="return submitForm()">
+        Name: <input type="text" id="name"
+               onfocus="changeBorder()"
+               onblur="restoreBorder()">     <br><br>
+
+        Email: <input type="email" id="email">     <br><br>
+   
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="message"></p>
+</html>
